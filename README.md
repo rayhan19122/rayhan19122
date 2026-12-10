@@ -54,10 +54,10 @@
 
 | Project | What it does | Tech | Links |
 |---|---|---|---|
-| 🏥 **Emergency Healthcare Access Platform** | Unified platform for emergency bed booking, ambulance dispatch, blood bank access and diagnostic test price comparison, with patient and admin flows and role-based access. Uses maps with real road distances and Bangladeshi Taka pricing. | ![Flutter](https://img.shields.io/badge/-Flutter_Web-02569B?logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black) | [Code](https://github.com/rayhan19122/emergency-health-services) · [Live Demo](YOUR_LIVE_LINK) |
-| 🐝 **Spelling Bee** | DESCRIBE_IN_ONE_LINE | TECH_USED | [Code](https://github.com/rayhan19122/spellingBee) · [Live Demo](YOUR_LIVE_LINK) |
-| 💸 **Spend Space** | DESCRIBE_IN_ONE_LINE | TECH_USED | [Code](https://github.com/rayhan19122/spend-space) · [Live Demo](YOUR_LIVE_LINK) |
-| 📚 **Vocab11** | DESCRIBE_IN_ONE_LINE | TECH_USED | [Code](https://github.com/rayhan19122/Vocab11) · [Live Demo](YOUR_LIVE_LINK) |
+| 🏥 **Health Hub** | Unified platform for emergency bed booking, ambulance dispatch, blood bank access and diagnostic test price comparison, with patient and admin flows and role-based access. Uses maps with real road distances and Bangladeshi Taka pricing. | ![Flutter](https://img.shields.io/badge/-Flutter_Web-02569B?logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black) | [Code](https://github.com/rayhan19122/emergency-health-services) · [Live Demo](https://health-hub-sdp4.web.app/) |
+| 🐝 **SpellingBee** | Practice spelling with spoken prompts, timed challenges, and review of missed words. | ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) | [Code](https://github.com/rayhan19122/spellingBee) · [Live Demo](https://spellingbeeeee.vercel.app/) |
+| 💸 **SpendSpace** | Track income, expenses, and budgets by project, with spending reports and CSV export. | ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?logo=supabase&logoColor=black) | [Code](https://github.com/rayhan19122/spend-space) · [Live Demo](https://spend-space.vercel.app/) |
+| 📚 **Vocab11** | Study lecture vocabulary with flashcards, quizzes, and progress tracking. | ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) | [Code](https://github.com/rayhan19122/Vocab11) · [Live Demo](https://vocab11.vercel.app/) |
 
 ## 🧠 Competitive Programming & Problem Solving
 
